@@ -1,0 +1,16 @@
+from app.routers.auth.auth import router as auth_router
+from app.routers.canales.canales import router as canales_router
+from app.routers.catalogo.categorias import router as categorias_router
+from app.routers.negocio.dashboard import router as dashboard_router
+from app.routers.canales.meta_config import router as meta_config_router
+from app.routers.catalogo.productos import router as productos_router
+from app.routers.catalogo.fotos import router as fotos_router
+from app.routers.publicaciones.publicaciones import router as publicaciones_router
+from app.routers.mensajes.conversaciones import router as conversaciones_router
+from app.routers.negocio.perfil import router as perfil_router
+from app.routers.webhooks.webhook_meta import router as webhook_meta_router
+from app.routers.webhooks.webhook_whatsapp import router as webhook_whatsapp_router
+from app.routers.publicaciones.contenido_automatico import router as contenido_automatico_router
+from app.routers.publicaciones.piloto_automatico import router as piloto_automatico_router
+from app.routers.marketplace.marketplace import router as marketplace_router
+from app.routers.agente.agente import router as agente_router

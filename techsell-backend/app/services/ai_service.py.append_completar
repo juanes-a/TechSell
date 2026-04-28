@@ -1,0 +1,11 @@
+    def completar_simple(self, prompt: str) -> str:
+        \"\"\"Llamada directa al LLM sin sistema de contexto — para clasificación interna.\"\"\"
+
+        # Soporte temperature baja para clasificación consistente (solo si provider soporta)
+        kwargs = {"max_tokens": 200}
+        if hasattr(self.client, 'chat') or self.provider in ["groq", "openai"]:
+            kwargs["temperature"] = 0.1
+
+        return self._llamar_ia(prompt, **kwargs)
+
+

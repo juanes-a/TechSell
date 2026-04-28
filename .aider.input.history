@@ -1,0 +1,55 @@
+
+# 2026-04-06 16:35:30.328772
++n
+
+# 2026-04-06 16:35:36.321044
++hello
+
+# 2026-04-06 16:35:40.008972
++n
+
+# 2026-04-06 16:35:45.820144
++hello
+
+# 2026-04-06 16:40:10.599663
++/chat-mode
+
+# 2026-04-06 16:40:37.277969
++hello
+
+# 2026-04-06 16:44:14.429352
++/;s
+
+# 2026-04-06 16:44:16.495432
++/ls
+
+# 2026-04-06 16:46:45.909572
++/add techsell-backend/app/bots/instagram_agente_bot.py
+
+# 2026-04-06 16:47:58.791490
++quiero implementar esta logica aqui: El método principal: Protocolo CDP (Chrome DevTools Protocol)                                
++                                                                                                                                      
++En lugar de mirar la pantalla como un humano, OpenClaw se conecta directamente a las "entrañas" del navegador (usualmente Chromium)   
++usando el mismo protocolo que usan los desarrolladores para hacer pruebas de software.                                                
++                                                                                                                                      
++    Lectura por Snapshot: Cuando la IA necesita ver la web, OpenClaw genera un Snapshot Inteligente. Toma el árbol DOM (el código     
++HTML de la página), lo limpia de basura y numera automáticamente los elementos interactivos (botones, enlaces, cajas de texto).       
++                                                                                                                                      
++    Acción directa: La IA no dice "haz click en las coordenadas (250, 400)". La IA lee el snapshot simplificado y dice algo como:     
++"Haz click en el elemento número [4] (que es el botón de Buscar)". OpenClaw ejecuta la acción directo en el código a velocidad de     
++máquina.                                                        
+
+# 2026-04-07 14:03:34.649296
++n
+
+# 2026-04-07 14:04:15.484122
++Hello
+
+# 2026-04-07 14:06:16.280266
++can read my project?
+
+# 2026-04-07 14:09:03.273558
++/add techsell-backend/app/bots/instagram_agente_bot.py
+
+# 2026-04-07 14:09:18.077468
++¿puedes explicarme qué hace la función principal de este bot?

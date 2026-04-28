@@ -1,0 +1,10 @@
+techsell-backend/venv/
+techsell-backend/.env
+techsell-backend/test_sync_real.py
+techsell-frontend/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.db
+*.sqlite
+.env
